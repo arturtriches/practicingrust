@@ -25,4 +25,16 @@ fn main() {
     let x:(i32,f64,char) = (12, 3.45, 'a'); //tupla pode ter tipo diferente por casa e NAO aumenta e diminui de tamanho é estatico
     println!("2o valor: {}",x.1); //dentro da chave eh so pra string (char nao conta voce testou)
 
+//array tem tamanho fixo e so pode ser de um tipo
+//sintaxe:
+
+    let a1 = [1,2,3,4,5];
+    let a2: [i32;5];
+    let a3 = [0; 5];
+
+    let 1_elem = a1[0];
+//em a2 declara e os : dao propriedade (tipo e tamanho ali)
+//bom pra informacoes que voce sabe a quantidade de
+//a3 declara 0 nas 5 posicoes que tem (mais top assim)
+//acesso por index eh começando no 0
 }
